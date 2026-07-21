@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="100dp"
+    android:gravity="center_vertical"
+    android:layout_marginBottom="2dp"
+    android:id="@+id/userItemLayout"
+    android:background="#eee">
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:src="@drawable/account"
+        app:strokeWidth="2dp"
+        android:padding="5dp"
+        android:layout_margin="8dp"
+        android:id="@+id/imageViewUserItem"
+        />
+        <TextView
+            android:id="@+id/textViewUserId"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="User Name"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:maxLines="2"
+            android:textStyle="bold"
+            android:ellipsize="end"
+            android:layout_margin="8dp"/>
+</LinearLayout>
